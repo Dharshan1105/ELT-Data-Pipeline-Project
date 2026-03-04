@@ -1,4 +1,4 @@
-# ELT Data Pipeline Project 🏦
+# ELT Data Pipeline Project 
 
 ## Project Overview
 
@@ -68,7 +68,7 @@ ELT-Bank-Data-Pipeline
 
 ## Technologies Used
 
-* Python 🐍
+* Python 
 * Pandas
 * SQLite
 * Jupyter Notebook
